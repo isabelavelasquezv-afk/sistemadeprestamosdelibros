@@ -1,0 +1,162 @@
+/* ======== ESTILOS GENERALES ======== */
+body {
+  font-family: 'Poppins', Arial, sans-serif;
+  margin: 0;
+  background: linear-gradient(135deg, #a0c4ff, #bdb2ff, #ffc6ff);
+  color: #333;
+  min-height: 100vh;
+  background-attachment: fixed;
+}
+
+h1 {
+  text-align: center;
+  color: white;
+  background: linear-gradient(90deg, #0077ff, #8c52ff);
+  padding: 25px;
+  margin: 0;
+  font-size: 2.3em;
+  text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.25);
+  letter-spacing: 1px;
+  box-shadow: 0 3px 15px rgba(0, 0, 0, 0.2);
+}
+
+/* ======== CONTENEDORES ======== */
+.form-section {
+  background: white;
+  padding: 25px;
+  margin: 40px auto;
+  max-width: 850px;
+  border-radius: 20px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  border: 3px solid transparent;
+  background-image: linear-gradient(white, white),
+    linear-gradient(135deg, #0077ff, #ff85c1);
+  background-origin: border-box;
+  background-clip: content-box, border-box;
+}
+
+.form-section:hover {
+  transform: scale(1.02);
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+h2 {
+  color: #0077ff;
+  border-left: 8px solid #ff85c1;
+  padding-left: 10px;
+  font-size: 1.4em;
+  margin-bottom: 15px;
+}
+
+/* ======== CAMPOS ======== */
+input {
+  padding: 12px;
+  margin: 8px 5px;
+  border-radius: 10px;
+  border: 2px solid #ccc;
+  width: calc(33% - 16px);
+  font-size: 1em;
+  transition: all 0.2s ease;
+  background: #f9f9f9;
+}
+
+input:focus {
+  border-color: #0077ff;
+  outline: none;
+  box-shadow: 0 0 8px rgba(0, 119, 255, 0.4);
+  background: #fff;
+}
+
+/* ======== BOTONES ======== */
+button {
+  padding: 12px 22px;
+  background: linear-gradient(135deg, #0077ff, #8c52ff, #ff85c1);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  margin-top: 10px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background: linear-gradient(135deg, #005ce6, #6d28ff, #ff4f9c);
+  transform: scale(1.08);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+}
+
+/* ======== TABLAS ======== */
+table {
+  width: 90%;
+  margin: 40px auto;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+  animation: fadeIn 1s ease;
+}
+
+th, td {
+  padding: 14px;
+  border-bottom: 1px solid #eee;
+  text-align: center;
+}
+
+th {
+  background: linear-gradient(90deg, #0077ff, #8c52ff);
+  color: white;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+tr:hover td {
+  background: #f0f4ff;
+  transition: background 0.3s ease;
+}
+
+.empty {
+  text-align: center;
+  color: #777;
+  padding: 25px;
+  font-style: italic;
+}
+
+/* ======== ANIMACIONES ======== */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ======== RESPONSIVE ======== */
+@media (max-width: 768px) {
+  input {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+
+  .form-section {
+    width: 90%;
+    padding: 20px;
+  }
+
+  table {
+    font-size: 0.9em;
+  }
+
+  button {
+    width: 100%;
+    margin-top: 15px;
+  }
+}

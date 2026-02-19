@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sistema de Gestión de Préstamos de Libros</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>📚 Sistema de Gestión de Préstamos de Libros</h1>
+
+  <!-- Sección para registrar libros -->
+  <section class="form-section">
+    <h2>Registrar Libro</h2>
+    <input type="text" id="titulo" placeholder="Título del libro" />
+    <input type="text" id="autor" placeholder="Autor" />
+    <input type="float" id="codigo" placeholder="Código o ID del libro" />
+    <button onclick="agregarLibro()">Agregar Libro</button>
+  </section>
+
+  <!-- Sección para registrar préstamos -->
+  <section class="form-section">
+    <h2>Registrar Préstamo</h2>
+    <input type="float" id="codigoPrestamo" placeholder="Código del libro" />
+    <input type="text" id="usuario" placeholder="Nombre del estudiante" />
+    <button onclick="prestarLibro()">Prestar Libro</button>
+  </section>
+
+  <h2>📘 Libros Registrados</h2>
+  <table id="tablaLibros">
+    <thead>
+      <tr>
+        <th>Código</th>
+        <th>Título</th>
+        <th>Autor</th>
+        <th>Estado</th>
+        <th>Acción</th>
+      </tr>
+    </thead>
+    <tbody></tbody>
+  </table>
+
+  <script src="script.js"></script>
+</body>
+</html>
